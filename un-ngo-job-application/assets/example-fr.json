@@ -1,0 +1,101 @@
+{
+  "lang": "fr",
+  "paper": "A4",
+  "cv_pages": 2,
+  "job": {
+    "title": "Chargé(e) de projet numérique",
+    "organisation": "Agence Exemple",
+    "number": "2026-0211"
+  },
+  "person": {
+    "name": "Moussa Exemple",
+    "location": "Dakar, Sénégal",
+    "phone": "+000 00 000 00 00",
+    "email": "moussa@example.org"
+  },
+  "cv": {
+    "headline": "Chargé de projet numérique",
+    "summary": "Chargé de projet numérique avec sept ans d'expérience dans des ONG internationales. Conduit des projets de digitalisation, de la définition du besoin à la formation des utilisateurs, et encadre des équipes de trois à cinq personnes.",
+    "competencies": [
+      {
+        "group": "Gestion de projet",
+        "items": [
+          "cadrage",
+          "budget",
+          "suivi des risques",
+          "gestion des prestataires"
+        ]
+      },
+      {
+        "group": "Outils",
+        "items": [
+          "KoboToolbox",
+          "Power BI",
+          "SharePoint"
+        ]
+      }
+    ],
+    "achievements": [
+      "Déploiement d'un outil de suivi dans 60 centres de santé ; délai de remontée des données réduit de 15 à 4 jours.",
+      "Formation de 120 agents : 92 % utilisent l'outil chaque semaine après six mois."
+    ],
+    "experience": [
+      {
+        "title": "Chargé de projet numérique",
+        "organisation": "ONG Exemple Santé",
+        "location": "Dakar, Sénégal",
+        "start": "mars 2021",
+        "end": "aujourd'hui",
+        "bullets": [
+          "Pilote trois projets numériques pour un budget annuel de 250 000 €.",
+          "Anime le comité de suivi avec le ministère et huit partenaires.",
+          "Encadre une équipe de quatre personnes : deux développeurs, une formatrice et un analyste.",
+          "Nombre d'utilisateurs actifs : [à compléter : nombre vérifié]."
+        ]
+      },
+      {
+        "title": "Assistant de projet",
+        "organisation": "Association Exemple",
+        "location": "Thiès, Sénégal",
+        "start": "janv. 2019",
+        "end": "févr. 2021",
+        "bullets": [
+          "A organisé la collecte de données dans 25 communes.",
+          "A rédigé les rapports trimestriels destinés aux bailleurs."
+        ]
+      }
+    ],
+    "education": [
+      "Master en gestion de projet, Université Exemple, Sénégal (2018)"
+    ],
+    "languages": [
+      {
+        "language": "Français",
+        "level": "courant"
+      },
+      {
+        "language": "Anglais",
+        "level": "professionnel"
+      },
+      {
+        "language": "Wolof",
+        "level": "langue maternelle"
+      }
+    ]
+  },
+  "letter": {
+    "date": "Dakar, le 15 janvier 2027",
+    "recipient": [
+      "Service des ressources humaines",
+      "Agence Exemple"
+    ],
+    "subject": "Objet : candidature au poste de chargé(e) de projet numérique, avis n° 2026-0211",
+    "greeting": "Madame, Monsieur,",
+    "paragraphs": [
+      "Vous cherchez une personne capable de conduire un projet numérique jusqu'à son usage réel sur le terrain. C'est ce que je fais depuis 2021 à Dakar, dans le secteur de la santé.",
+      "Dans 60 centres de santé, les données arrivaient avec 15 jours de retard. J'ai défini le besoin avec les équipes, choisi un outil utilisable hors connexion et formé 120 agents. Le délai est passé à 4 jours, et 92 % des agents utilisent encore l'outil chaque semaine.",
+      "Je serais heureux d'échanger avec vous sur la façon dont cette expérience pourrait servir vos projets."
+    ],
+    "closing": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  }
+}

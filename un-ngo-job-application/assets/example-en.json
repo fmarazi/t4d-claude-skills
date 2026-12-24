@@ -1,0 +1,139 @@
+{
+  "lang": "en",
+  "paper": "A4",
+  "cv_pages": 3,
+  "job": {
+    "title": "Information Management Officer",
+    "grade": "P-3",
+    "organisation": "Example Relief Agency",
+    "number": "2026-0147"
+  },
+  "person": {
+    "name": "Amina Example",
+    "location": "Nairobi, Kenya",
+    "phone": "+000 00 000 000",
+    "email": "amina@example.org",
+    "linkedin": "https://www.linkedin.com/in/example"
+  },
+  "cv": {
+    "summary": "Information Management Officer with nine years of experience in humanitarian data, including six years with international organizations in emergency and development settings. Leads data collection, analysis and reporting for multi-sector programmes, and coordinates information management working groups with government and partners. Works in English and French.",
+    "competencies": [
+      {
+        "group": "Information management",
+        "items": [
+          "needs assessments",
+          "data quality assurance",
+          "information products",
+          "data protection"
+        ]
+      },
+      {
+        "group": "Tools",
+        "items": [
+          "KoboToolbox",
+          "Power BI",
+          "SQL",
+          "QGIS",
+          "Python"
+        ]
+      },
+      {
+        "group": "Coordination",
+        "items": [
+          "cluster coordination",
+          "partner training",
+          "stakeholder engagement"
+        ]
+      }
+    ],
+    "achievements": [
+      "Cut the time to publish the monthly situation report from ten days to three by replacing manual spreadsheets with a shared Power BI model.",
+      "Led a needs assessment of 4,200 households in five districts with 12 partners; its results guided the 2025 response plan.",
+      "Trained 85 staff from 14 partner organizations in mobile data collection and data protection."
+    ],
+    "experience": [
+      {
+        "title": "Information Management Officer",
+        "organisation": "Example Relief Agency",
+        "location": "Nairobi, Kenya",
+        "start": "Mar 2022",
+        "end": "Present",
+        "bullets": [
+          "Manage the information management unit (four staff) and a yearly data budget of USD 310,000.",
+          "Coordinate the inter-agency information management working group, which brings together 22 organizations.",
+          "Design needs assessments and monitoring forms in KoboToolbox, with data quality checks before each publication.",
+          "Introduced a data protection checklist now used for every survey that collects personal data.",
+          "Advise senior managers on survey methods, sampling and the limits of the available data.",
+          "Brief donors and government counterparts twice a year on trends in needs and gaps in the response."
+        ]
+      },
+      {
+        "title": "Data and Reporting Officer",
+        "organisation": "Example Children’s Foundation, Regional Office for Eastern and Southern Africa",
+        "location": "Kampala, Uganda",
+        "start": "Jan 2019",
+        "end": "Feb 2022",
+        "bullets": [
+          "Built a monitoring database in SQL that covers 130 schools and 48 health centres.",
+          "Produced maps and dashboards for weekly decision meetings during the 2020 flood response.",
+          "Supervised two data assistants and 30 enumerators.",
+          "Agreed on common indicators with three ministries, which ended duplicate reporting by schools.",
+          "Wrote the user guide and trained 25 government staff to run the database themselves."
+        ]
+      },
+      {
+        "title": "Monitoring and Evaluation Assistant",
+        "organisation": "Example Rural Development Network",
+        "location": "Kisumu, Kenya",
+        "start": "Jun 2017",
+        "end": "Dec 2018",
+        "bullets": [
+          "Collected and cleaned programme data from 40 villages.",
+          "Wrote quarterly donor reports, all delivered on time.",
+          "Helped run two baseline surveys and one final evaluation."
+        ]
+      }
+    ],
+    "earlier": [
+      "Research Intern, Example Policy Institute, Nairobi (2016)"
+    ],
+    "education": [
+      "Master of Science in Statistics, Example University, Kenya (2017)",
+      "Bachelor of Science in Mathematics, Example University, Kenya (2014)"
+    ],
+    "certifications": [
+      "Project Management Professional (PMP), 2023"
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "level": "Fluent"
+      },
+      {
+        "language": "French",
+        "level": "Fluent"
+      },
+      {
+        "language": "Swahili",
+        "level": "Native"
+      }
+    ]
+  },
+  "letter": {
+    "date": "15 January 2027",
+    "recipient": [
+      "Human Resources Section",
+      "Example Relief Agency"
+    ],
+    "subject": "Application for Information Management Officer (P-3), vacancy 2026-0147",
+    "greeting": "Dear Hiring Manager,",
+    "paragraphs": [
+      "Your vacancy asks for someone who can turn field data into decisions while keeping partners around the same table. That is the work I have led for the past four years in Nairobi, and I would like to bring it to your regional response.",
+      "In 2025, our response plan had no reliable household data for five districts. I led a needs assessment with 12 partners: I designed the forms in KoboToolbox, trained the enumerators and checked data quality every evening. We reached 4,200 households in three weeks, and the results guided the allocation of the response budget.",
+      "You also need clear and regular reporting. Our monthly situation report used to take ten days to publish. I replaced the separate spreadsheets with one Power BI model and agreed on a single calendar with programme teams. The report now comes out in three days.",
+      "I coordinate an information management working group of 22 organizations, in English and French. It has taught me to agree on simple shared standards first, and to add tools only when they help.",
+      "I would welcome the chance to discuss how this experience could support your team. Thank you for considering my application."
+    ],
+    "closing": "Yours sincerely,"
+  }
+}
