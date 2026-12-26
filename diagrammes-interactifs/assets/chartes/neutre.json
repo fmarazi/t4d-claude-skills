@@ -1,0 +1,9 @@
+{
+  "nom": "Neutre, pour un document sans charte",
+  "principale": "#2B3440",
+  "accent": "#0F766E",
+  "fond": "#FFFFFF",
+  "texte": "#1B1F24",
+  "police_titre": "Arial",
+  "police_texte": "Arial"
+}

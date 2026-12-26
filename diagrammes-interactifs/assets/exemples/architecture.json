@@ -1,0 +1,33 @@
+{
+  "type": "architecture",
+  "titre": "Assistant IA d'une bibliothèque municipale",
+  "sous_titre": "Exemple fictif : comment une question de lecteur reçoit une réponse vérifiée.",
+  "zones": [
+    {"id": "public", "titre": "Lecteurs"},
+    {"id": "service", "titre": "Service en ligne"},
+    {"id": "interne", "titre": "Données de la bibliothèque"}
+  ],
+  "elements": [
+    {"id": "lecteur", "titre": "Lecteur", "texte": "Pose une question", "zone": "public", "icone": "personne", "role": "externe"},
+    {"id": "app", "titre": "Application mobile", "zone": "public", "icone": "mobile"},
+    {"id": "passerelle", "titre": "Passerelle", "texte": "Vérifie l'accès", "zone": "service", "icone": "bouclier", "detail": "Bloque les demandes non autorisées et limite le nombre de questions par minute."},
+    {"id": "agent", "titre": "Agent IA", "texte": "Cherche puis rédige", "zone": "service", "icone": "ia", "role": "principal", "detail": "L'agent choisit la source à consulter, lit les résultats, puis rédige une réponse avec ses références."},
+    {"id": "humain", "titre": "Bibliothécaire", "texte": "Traite les cas difficiles", "zone": "service", "icone": "equipe", "role": "accent", "detail": "Reçoit les questions auxquelles l'agent ne sait pas répondre avec certitude."},
+    {"id": "catalogue", "titre": "Catalogue des livres", "zone": "interne", "icone": "base", "role": "donnee"},
+    {"id": "regles", "titre": "Règlement et horaires", "zone": "interne", "icone": "document", "role": "donnee"}
+  ],
+  "liens": [
+    {"de": "lecteur", "vers": "app"},
+    {"de": "app", "vers": "passerelle", "texte": "question"},
+    {"de": "passerelle", "vers": "agent"},
+    {"de": "agent", "vers": "catalogue", "texte": "recherche"},
+    {"de": "agent", "vers": "regles", "texte": "lecture"},
+    {"de": "agent", "vers": "humain", "texte": "en cas de doute", "style": "pointille"}
+  ],
+  "legende": {"standard": "Composant", "principal": "Cœur du système", "accent": "Contrôle humain", "externe": "Hors du système", "pointille": "Seulement si besoin"},
+  "parcours": [
+    {"titre": "La question arrive", "texte": "Le lecteur écrit dans l'application. La passerelle vérifie qu'il a le droit de demander.", "montrer": ["lecteur", "app", "passerelle"]},
+    {"titre": "L'agent consulte les sources", "texte": "Il ne répond pas de mémoire : il lit le catalogue et le règlement.", "montrer": ["agent", "catalogue", "regles"]},
+    {"titre": "Un humain garde la main", "texte": "En cas de doute, la question part chez un bibliothécaire.", "montrer": ["agent", "humain"]}
+  ]
+}

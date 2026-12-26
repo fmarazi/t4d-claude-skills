@@ -1,0 +1,13 @@
+{
+  "type": "chronologie",
+  "titre": "Lancer une formation en ligne en six mois",
+  "sous_titre": "Exemple fictif",
+  "elements": [
+    {"id": "a", "date": "Janvier", "titre": "Interroger 10 élèves", "texte": "Comprendre leurs blocages"},
+    {"id": "b", "date": "Février", "titre": "Écrire le plan", "texte": "6 leçons courtes"},
+    {"id": "c", "date": "Mars", "titre": "Tourner la leçon 1"},
+    {"id": "d", "date": "Avril", "titre": "Tester avec un petit groupe", "role": "accent"},
+    {"id": "e", "date": "Mai", "titre": "Corriger et finir"},
+    {"id": "f", "date": "Juin", "titre": "Ouvrir les inscriptions", "role": "principal"}
+  ]
+}

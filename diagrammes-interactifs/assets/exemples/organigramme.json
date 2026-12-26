@@ -1,0 +1,21 @@
+{
+  "type": "organigramme",
+  "titre": "Équipe d'un festival de quartier",
+  "sous_titre": "Exemple fictif",
+  "elements": [
+    {"id": "dir", "titre": "Coordination", "texte": "Aïcha", "role": "principal"},
+    {"id": "prog", "titre": "Programmation", "texte": "Marc"},
+    {"id": "log", "titre": "Logistique", "texte": "Fatou"},
+    {"id": "com", "titre": "Communication", "texte": "Idriss"},
+    {"id": "mus", "titre": "Scène musicale", "texte": "?"},
+    {"id": "conte", "titre": "Contes et ateliers", "texte": "Zahra"},
+    {"id": "son", "titre": "Son et lumière", "texte": "Paul"},
+    {"id": "accueil", "titre": "Accueil du public", "texte": "Awa"},
+    {"id": "secu", "titre": "Sécurité", "texte": "Brahim"}
+  ],
+  "liens": [
+    {"de": "dir", "vers": "prog"}, {"de": "dir", "vers": "log"}, {"de": "dir", "vers": "com"},
+    {"de": "prog", "vers": "mus"}, {"de": "prog", "vers": "conte"},
+    {"de": "log", "vers": "son"}, {"de": "log", "vers": "accueil"}, {"de": "log", "vers": "secu"}
+  ]
+}
